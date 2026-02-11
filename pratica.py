@@ -14,7 +14,7 @@ plt.plot(df["Bimestre"], df["Nota_Quimica"], marker='*', linestyle=':', label='N
 
 plt.title("Bimestre/nota")
 plt.xlabel("Bimestre")
-plt.ylabel("nota")
+plt.ylabel("Nota")
 
 plt.ylim(0, 12)
 plt.yticks(range(0, 11))
